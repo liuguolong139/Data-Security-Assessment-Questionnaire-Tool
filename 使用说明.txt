@@ -1,0 +1,15 @@
+数据安全评估问卷调查系统 - 便携版
+
+使用说明：
+1. 确保计算机已安装Python 3.6或更高版本
+2. 双击"启动系统.bat"运行程序
+3. 如果无法运行，请安装Python后再试
+
+文件说明：
+- simple_questionnaire.py: 主程序文件
+- questionnaire_data*.csv: 问卷数据文件  
+- excel_reader.py: Excel读取工具
+- 启动系统.bat: 启动脚本
+
+版本：1.0
+更新时间：2025-09-10
